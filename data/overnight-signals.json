@@ -1,63 +1,63 @@
 {
-  "update_time": "2026-12-11 11:13:58",
+  "update_time": "2026-12-15 21:03:02",
   "us_indices": [
     {
       "name": "S&P 500",
       "ticker": "^GSPC",
-      "close": 7046.57,
-      "change": -211.5,
-      "change_pct": -2.91
+      "close": 6984.58,
+      "change": -81.59,
+      "change_pct": -1.15
     },
     {
       "name": "Nasdaq",
       "ticker": "^IXIC",
-      "close": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03
+      "close": 23308.75,
+      "change": -279.21,
+      "change_pct": -1.18
     },
     {
       "name": "Dow Jones",
       "ticker": "^DJI",
-      "close": 49148.59,
-      "change": -1586.58,
-      "change_pct": -3.13
+      "close": 48499.55,
+      "change": -494.33,
+      "change_pct": -1.01
     },
     {
       "name": "VIX",
       "ticker": "^VIX",
-      "close": 26.23,
-      "change": 5.5,
-      "change_pct": 26.53
+      "close": 23.42,
+      "change": -1.19,
+      "change_pct": -4.84
     },
     {
       "name": "SOX (Semiconductors)",
       "ticker": "^SOX",
-      "close": 8794.95,
-      "change": -433.19,
-      "change_pct": -4.69
+      "close": 8886.08,
+      "change": -281.76,
+      "change_pct": -3.07
     }
   ],
   "asia_indices": [
     {
       "name": "TWSE Index",
       "ticker": "^TWII",
-      "close": 36824.51,
-      "change": -2055.61,
-      "change_pct": -5.29
+      "close": 36102.06,
+      "change": -926.11,
+      "change_pct": -2.5
     },
     {
       "name": "Hang Seng",
       "ticker": "^HSI",
-      "close": 22047.06,
-      "change": -377.37,
-      "change_pct": -1.68
+      "close": 22126.36,
+      "change": -206.01,
+      "change_pct": -0.92
     },
     {
       "name": "Nikkei 225",
       "ticker": "^N225",
-      "close": 57888.12,
-      "change": -1925.92,
-      "change_pct": -3.22
+      "close": 58198.21,
+      "change": -485.35,
+      "change_pct": -0.83
     }
   ],
   "sgx_futures": [
@@ -66,8 +66,8 @@
       "contract": "TWN Z26",
       "ticker": "TWN-Z26.SI",
       "month": "Dec 2026",
-      "date": "2026-12-11",
-      "close": 3121.5,
+      "date": "2026-12-15",
+      "close": 3051.5,
       "prev_close": null,
       "change_pct": null,
       "source": "Yahoo Finance"
@@ -77,8 +77,8 @@
       "contract": "TWN F27",
       "ticker": "TWN-F27.SI",
       "month": "Jan 2027",
-      "date": "2026-12-11",
-      "close": 3119.75,
+      "date": "2026-12-15",
+      "close": 3059.75,
       "prev_close": null,
       "change_pct": null,
       "source": "Yahoo Finance"
@@ -89,32 +89,12 @@
       "name": "TSMC",
       "tw_ticker": "2330.TW",
       "adr_ticker": "TSM",
-      "tw_close": 2005.0,
-      "tw_change_pct": -4.98,
-      "adr_close": 324.26,
-      "adr_change_pct": -4.73,
-      "fx_rate": 33.1,
+      "tw_close": 2000.0,
+      "tw_change_pct": -2.44,
+      "adr_close": 323.2,
+      "adr_change_pct": -2.35,
+      "fx_rate": 33.09,
       "basis_table": [
-        {
-          "adr_date": "Dec 03",
-          "adr_close": 374.88,
-          "fx_rate": 32.92,
-          "tw_open_next": 2207.69,
-          "adr_fx": 12340.38,
-          "tw_x_ratio": 11038.43,
-          "basis": 1.1179,
-          "premium_pct": 11.79
-        },
-        {
-          "adr_date": "Dec 04",
-          "adr_close": 357.3,
-          "fx_rate": 33.04,
-          "tw_open_next": 2117.98,
-          "adr_fx": 11805.03,
-          "tw_x_ratio": 10589.92,
-          "basis": 1.1147,
-          "premium_pct": 11.47
-        },
         {
           "adr_date": "Dec 07",
           "adr_close": 339.74,
@@ -144,46 +124,46 @@
           "tw_x_ratio": 10050.0,
           "basis": 1.1176,
           "premium_pct": 11.76
+        },
+        {
+          "adr_date": "Dec 10",
+          "adr_close": 324.26,
+          "fx_rate": 33.04,
+          "tw_open_next": 2045.0,
+          "adr_fx": 10712.45,
+          "tw_x_ratio": 10225.0,
+          "basis": 1.0477,
+          "premium_pct": 4.77
+        },
+        {
+          "adr_date": "Dec 11",
+          "adr_close": 330.97,
+          "fx_rate": 33.04,
+          "tw_open_next": 2000.0,
+          "adr_fx": 10936.7,
+          "tw_x_ratio": 10000.0,
+          "basis": 1.0937,
+          "premium_pct": 9.37
         }
       ],
-      "avg_basis": 1.0885,
-      "avg_premium_pct": 8.85,
-      "predicted_open": 1971.83,
-      "gap_pct": -1.65,
-      "signal": "BEARISH",
-      "signal_icon": "🔴",
-      "signal_text": "Already ahead, expect pullback"
+      "avg_basis": 1.0703,
+      "avg_premium_pct": 7.03,
+      "predicted_open": 1998.57,
+      "gap_pct": -0.07,
+      "signal": "NEUTRAL",
+      "signal_icon": "⚪",
+      "signal_text": "Minor adjustment expected"
     },
     {
       "name": "UMC",
       "tw_ticker": "2303.TW",
       "adr_ticker": "UMC",
-      "tw_close": 83.7,
-      "tw_change_pct": -4.99,
-      "adr_close": 13.06,
-      "adr_change_pct": -4.18,
-      "fx_rate": 33.1,
+      "tw_close": 79.7,
+      "tw_change_pct": -3.39,
+      "adr_close": 12.41,
+      "adr_change_pct": -5.56,
+      "fx_rate": 33.09,
       "basis_table": [
-        {
-          "adr_date": "Dec 03",
-          "adr_close": 14.47,
-          "fx_rate": 32.92,
-          "tw_open_next": 89.0,
-          "adr_fx": 476.32,
-          "tw_x_ratio": 445.0,
-          "basis": 1.0704,
-          "premium_pct": 7.04
-        },
-        {
-          "adr_date": "Dec 04",
-          "adr_close": 13.84,
-          "fx_rate": 33.04,
-          "tw_open_next": 85.9,
-          "adr_fx": 457.27,
-          "tw_x_ratio": 429.5,
-          "basis": 1.0647,
-          "premium_pct": 6.47
-        },
         {
           "adr_date": "Dec 07",
           "adr_close": 13.27,
@@ -213,12 +193,32 @@
           "tw_x_ratio": 425.0,
           "basis": 1.0583,
           "premium_pct": 5.83
+        },
+        {
+          "adr_date": "Dec 10",
+          "adr_close": 13.06,
+          "fx_rate": 33.04,
+          "tw_open_next": 85.3,
+          "adr_fx": 431.46,
+          "tw_x_ratio": 426.5,
+          "basis": 1.0116,
+          "premium_pct": 1.16
+        },
+        {
+          "adr_date": "Dec 11",
+          "adr_close": 13.14,
+          "fx_rate": 33.04,
+          "tw_open_next": 82.0,
+          "adr_fx": 434.2,
+          "tw_x_ratio": 410.0,
+          "basis": 1.059,
+          "premium_pct": 5.9
         }
       ],
-      "avg_basis": 1.0367,
-      "avg_premium_pct": 3.67,
-      "predicted_open": 83.39,
-      "gap_pct": -0.37,
+      "avg_basis": 1.0238,
+      "avg_premium_pct": 2.38,
+      "predicted_open": 80.22,
+      "gap_pct": 0.66,
       "signal": "NEUTRAL",
       "signal_icon": "⚪",
       "signal_text": "Minor adjustment expected"
@@ -227,32 +227,12 @@
       "name": "ASE",
       "tw_ticker": "3711.TW",
       "adr_ticker": "ASX",
-      "tw_close": 489.5,
-      "tw_change_pct": -8.68,
-      "adr_close": 31.22,
-      "adr_change_pct": -5.34,
-      "fx_rate": 33.1,
+      "tw_close": 482.5,
+      "tw_change_pct": -4.27,
+      "adr_close": 30.02,
+      "adr_change_pct": -3.78,
+      "fx_rate": 33.09,
       "basis_table": [
-        {
-          "adr_date": "Dec 03",
-          "adr_close": 35.69,
-          "fx_rate": 32.92,
-          "tw_open_next": 554.0,
-          "adr_fx": 1174.84,
-          "tw_x_ratio": 1108.0,
-          "basis": 1.0603,
-          "premium_pct": 6.03
-        },
-        {
-          "adr_date": "Dec 04",
-          "adr_close": 34.17,
-          "fx_rate": 33.04,
-          "tw_open_next": 524.0,
-          "adr_fx": 1128.97,
-          "tw_x_ratio": 1048.0,
-          "basis": 1.0773,
-          "premium_pct": 7.73
-        },
         {
           "adr_date": "Dec 07",
           "adr_close": 32.16,
@@ -282,15 +262,35 @@
           "tw_x_ratio": 1032.0,
           "basis": 1.0546,
           "premium_pct": 5.46
+        },
+        {
+          "adr_date": "Dec 10",
+          "adr_close": 31.22,
+          "fx_rate": 33.04,
+          "tw_open_next": 513.0,
+          "adr_fx": 1031.4,
+          "tw_x_ratio": 1026.0,
+          "basis": 1.0053,
+          "premium_pct": 0.53
+        },
+        {
+          "adr_date": "Dec 11",
+          "adr_close": 31.2,
+          "fx_rate": 33.04,
+          "tw_open_next": 496.0,
+          "adr_fx": 1030.99,
+          "tw_x_ratio": 992.0,
+          "basis": 1.0393,
+          "premium_pct": 3.93
         }
       ],
-      "avg_basis": 1.0329,
-      "avg_premium_pct": 3.29,
-      "predicted_open": 500.17,
-      "gap_pct": 2.18,
-      "signal": "BULLISH",
-      "signal_icon": "🟢",
-      "signal_text": "Strong catch-up rally expected"
+      "avg_basis": 1.0143,
+      "avg_premium_pct": 1.43,
+      "predicted_open": 489.71,
+      "gap_pct": 1.49,
+      "signal": "NEUTRAL",
+      "signal_icon": "⚪",
+      "signal_text": "Minor adjustment expected"
     }
   ]
 }
